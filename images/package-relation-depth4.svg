@@ -1,0 +1,126 @@
+<svg width="773px" height="320px"
+ viewBox="0.00 0.00 773.19 320.14" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g id="graph0" class="graph" transform=" rotate(0) translate(4 316.14)">
+<title>%3</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-316.14 769.19,-316.14 769.19,4 -4,4"/>
+<text text-anchor="middle" x="382.6" y="-15.62" font-family="Times,serif" font-size="14.00">パッケージ関連図 [2019.12.4]</text>
+<g id="clust1" class="cluster">
+<title>cluster_library.domain.type</title>
+<polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="532.19,-202.14 532.19,-304.14 757.19,-304.14 757.19,-202.14 532.19,-202.14"/>
+<text text-anchor="middle" x="644.69" y="-288.94" font-family="Times,serif" font-size="14.00">ビジネスルールを表現する基本型</text>
+<text text-anchor="middle" x="644.69" y="-267.94" font-family="Times,serif" font-size="14.00">library.domain.type</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_library.domain.model</title>
+<polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="122.19,-38.82 122.19,-304.14 524.19,-304.14 524.19,-38.82 122.19,-38.82"/>
+<text text-anchor="middle" x="323.19" y="-288.94" font-family="Times,serif" font-size="14.00">ビジネスルールを表現する複合型</text>
+<text text-anchor="middle" x="323.19" y="-267.94" font-family="Times,serif" font-size="14.00">library.domain.model</text>
+</g>
+<!-- summary -->
+<g id="node1" class="node">
+<title>summary</title>
+<polygon fill="none" stroke="black" points="108.59,-258.28 -0.2,-258.28 -0.2,-205 114.59,-205 114.59,-252.28 108.59,-258.28"/>
+<polyline fill="none" stroke="black" points="108.59,-258.28 108.59,-252.28 "/>
+<polyline fill="none" stroke="black" points="114.59,-252.28 108.59,-252.28 "/>
+<text text-anchor="start" x="8" y="-243.26" font-family="Times,serif" font-size="14.00">パッケージ数: 8</text>
+<text text-anchor="start" x="8" y="-220.44" font-family="Times,serif" font-size="14.00">関連数: 7</text>
+</g>
+<!-- library.domain.model.order -->
+<g id="node2" class="node">
+<title>library.domain.model.order</title>
+<polygon fill="#eedd82" stroke="black" points="516.19,-168.82 444.19,-168.82 444.19,-125.82 516.19,-125.82 516.19,-168.82"/>
+<text text-anchor="middle" x="480.19" y="-153.62" font-family="Times,serif" font-size="14.00">書籍発注</text>
+<text text-anchor="middle" x="480.19" y="-132.62" font-family="Times,serif" font-size="14.00">order</text>
+</g>
+<!-- library.domain.model.book -->
+<g id="node3" class="node">
+<title>library.domain.model.book</title>
+<polygon fill="#eedd82" stroke="black" points="349.19,-89.82 295.19,-89.82 295.19,-46.82 349.19,-46.82 349.19,-89.82"/>
+<text text-anchor="middle" x="322.19" y="-74.62" font-family="Times,serif" font-size="14.00">本</text>
+<text text-anchor="middle" x="322.19" y="-53.62" font-family="Times,serif" font-size="14.00">book</text>
+</g>
+<!-- library.domain.model.order&#45;&gt;library.domain.model.book -->
+<g id="edge1" class="edge">
+<title>library.domain.model.order&#45;&gt;library.domain.model.book</title>
+<path fill="none" stroke="black" d="M443.95,-128.65C418.31,-116.16 384.07,-99.47 358.43,-86.98"/>
+<polygon fill="black" stroke="black" points="359.93,-83.81 349.4,-82.58 356.86,-90.11 359.93,-83.81"/>
+</g>
+<!-- library.domain.model.bookshelf -->
+<g id="node4" class="node">
+<title>library.domain.model.bookshelf</title>
+<polygon fill="#eedd82" stroke="black" points="411.91,-253.14 340.48,-253.14 340.48,-210.14 411.91,-210.14 411.91,-253.14"/>
+<text text-anchor="middle" x="376.19" y="-237.94" font-family="Times,serif" font-size="14.00">書架</text>
+<text text-anchor="middle" x="376.19" y="-216.94" font-family="Times,serif" font-size="14.00">bookshelf</text>
+</g>
+<!-- library.domain.model.bookcollection -->
+<g id="node5" class="node">
+<title>library.domain.model.bookcollection</title>
+<polygon fill="#eedd82" stroke="black" points="425.9,-168.82 326.49,-168.82 326.49,-125.82 425.9,-125.82 425.9,-168.82"/>
+<text text-anchor="middle" x="376.19" y="-153.62" font-family="Times,serif" font-size="14.00">蔵書</text>
+<text text-anchor="middle" x="376.19" y="-132.62" font-family="Times,serif" font-size="14.00">bookcollection</text>
+</g>
+<!-- library.domain.model.bookshelf&#45;&gt;library.domain.model.bookcollection -->
+<g id="edge2" class="edge">
+<title>library.domain.model.bookshelf&#45;&gt;library.domain.model.bookcollection</title>
+<path fill="none" stroke="black" d="M376.19,-209.87C376.19,-200.61 376.19,-189.5 376.19,-179.29"/>
+<polygon fill="black" stroke="black" points="379.69,-179.09 376.19,-169.09 372.69,-179.09 379.69,-179.09"/>
+</g>
+<!-- library.domain.model.bookcollection&#45;&gt;library.domain.model.book -->
+<g id="edge7" class="edge">
+<title>library.domain.model.bookcollection&#45;&gt;library.domain.model.book</title>
+<path fill="none" stroke="black" d="M361.72,-125.69C355.85,-117.31 348.97,-107.49 342.6,-98.42"/>
+<polygon fill="black" stroke="black" points="345.31,-96.19 336.71,-90.01 339.58,-100.21 345.31,-96.19"/>
+</g>
+<!-- library.domain.model.reservation -->
+<g id="node6" class="node">
+<title>library.domain.model.reservation</title>
+<polygon fill="#eedd82" stroke="black" points="308.39,-168.82 230,-168.82 230,-125.82 308.39,-125.82 308.39,-168.82"/>
+<text text-anchor="middle" x="269.19" y="-153.62" font-family="Times,serif" font-size="14.00">貸出予約</text>
+<text text-anchor="middle" x="269.19" y="-132.62" font-family="Times,serif" font-size="14.00">reservation</text>
+</g>
+<!-- library.domain.model.reservation&#45;&gt;library.domain.model.book -->
+<g id="edge3" class="edge">
+<title>library.domain.model.reservation&#45;&gt;library.domain.model.book</title>
+<path fill="none" stroke="black" d="M283.4,-125.69C289.16,-117.31 295.92,-107.49 302.17,-98.42"/>
+<polygon fill="black" stroke="black" points="305.17,-100.23 307.95,-90.01 299.4,-96.26 305.17,-100.23"/>
+</g>
+<!-- library.domain.model.member -->
+<g id="node7" class="node">
+<title>library.domain.model.member</title>
+<polygon fill="#eedd82" stroke="black" points="239.06,-89.82 177.33,-89.82 177.33,-46.82 239.06,-46.82 239.06,-89.82"/>
+<text text-anchor="middle" x="208.19" y="-74.62" font-family="Times,serif" font-size="14.00">会員</text>
+<text text-anchor="middle" x="208.19" y="-53.62" font-family="Times,serif" font-size="14.00">member</text>
+</g>
+<!-- library.domain.model.reservation&#45;&gt;library.domain.model.member -->
+<g id="edge4" class="edge">
+<title>library.domain.model.reservation&#45;&gt;library.domain.model.member</title>
+<path fill="none" stroke="black" d="M252.85,-125.69C246.08,-117.14 238.11,-107.09 230.8,-97.86"/>
+<polygon fill="black" stroke="black" points="233.54,-95.68 224.59,-90.01 228.05,-100.02 233.54,-95.68"/>
+</g>
+<!-- library.domain.model.bookonloan -->
+<g id="node8" class="node">
+<title>library.domain.model.bookonloan</title>
+<polygon fill="#eedd82" stroke="black" points="212.3,-168.82 130.09,-168.82 130.09,-125.82 212.3,-125.82 212.3,-168.82"/>
+<text text-anchor="middle" x="171.19" y="-153.62" font-family="Times,serif" font-size="14.00">貸出図書</text>
+<text text-anchor="middle" x="171.19" y="-132.62" font-family="Times,serif" font-size="14.00">bookonloan</text>
+</g>
+<!-- library.domain.model.bookonloan&#45;&gt;library.domain.model.book -->
+<g id="edge5" class="edge">
+<title>library.domain.model.bookonloan&#45;&gt;library.domain.model.book</title>
+<path fill="none" stroke="black" d="M211.66,-125.69C234.74,-113.91 263.44,-99.28 285.81,-87.87"/>
+<polygon fill="black" stroke="black" points="287.66,-90.86 294.98,-83.2 284.48,-84.62 287.66,-90.86"/>
+</g>
+<!-- library.domain.model.bookonloan&#45;&gt;library.domain.model.member -->
+<g id="edge6" class="edge">
+<title>library.domain.model.bookonloan&#45;&gt;library.domain.model.member</title>
+<path fill="none" stroke="black" d="M181.11,-125.69C185.01,-117.57 189.56,-108.1 193.81,-99.26"/>
+<polygon fill="black" stroke="black" points="197.08,-100.54 198.25,-90.01 190.77,-97.51 197.08,-100.54"/>
+</g>
+<!-- library.domain.type.date -->
+<g id="node9" class="node">
+<title>library.domain.type.date</title>
+<polygon fill="#eedd82" stroke="black" points="671.19,-253.14 617.19,-253.14 617.19,-210.14 671.19,-210.14 671.19,-253.14"/>
+<text text-anchor="middle" x="644.19" y="-237.94" font-family="Times,serif" font-size="14.00">日付</text>
+<text text-anchor="middle" x="644.19" y="-216.94" font-family="Times,serif" font-size="14.00">date</text>
+</g>
+</g>
+</svg>
