@@ -1,0 +1,367 @@
+<svg width="1588px" height="483px"
+ viewBox="0.00 0.00 1588.00 482.73" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g id="graph0" class="graph" transform=" rotate(0) translate(4 478.73)">
+<title>%3</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-478.73 1584,-478.73 1584,4 -4,4"/>
+<text text-anchor="middle" x="790" y="-15.62" font-family="Times,serif" font-size="14.00">ビジネスルール関連図 [2019.12.4]</text>
+<g id="clust1" class="cluster">
+<title>cluster_library.domain.model.order</title>
+<polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="1205,-295.82 1205,-376.82 1293,-376.82 1293,-295.82 1205,-295.82"/>
+<text text-anchor="middle" x="1249" y="-361.62" font-family="Times,serif" font-size="14.00">order</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_library.domain.type.date</title>
+<polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="190,-38.82 190,-198.82 436,-198.82 436,-38.82 190,-38.82"/>
+<text text-anchor="middle" x="313" y="-183.62" font-family="Times,serif" font-size="14.00">date</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_library.domain.model.reserving</title>
+<polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="353,-206.82 353,-377.73 926,-377.73 926,-206.82 353,-206.82"/>
+<text text-anchor="middle" x="639.5" y="-362.53" font-family="Times,serif" font-size="14.00">reserving</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_library.domain.model.bookcollection</title>
+<polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="1318,-206.82 1318,-376.82 1572,-376.82 1572,-206.82 1318,-206.82"/>
+<text text-anchor="middle" x="1445" y="-361.62" font-family="Times,serif" font-size="14.00">bookcollection</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_library.domain.model.bookonloan</title>
+<polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="8,-206.82 8,-376.82 345,-376.82 345,-206.82 8,-206.82"/>
+<text text-anchor="middle" x="176.5" y="-361.62" font-family="Times,serif" font-size="14.00">bookonloan</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_library.domain.model.member</title>
+<polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="934,-117.82 934,-287.82 1114,-287.82 1114,-117.82 934,-117.82"/>
+<text text-anchor="middle" x="1024" y="-272.62" font-family="Times,serif" font-size="14.00">member</text>
+</g>
+<g id="clust7" class="cluster">
+<title>cluster_library.domain.model.bookshelf</title>
+<polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="1467,-385.73 1467,-466.73 1557,-466.73 1557,-385.73 1467,-385.73"/>
+<text text-anchor="middle" x="1512" y="-451.53" font-family="Times,serif" font-size="14.00">bookshelf</text>
+</g>
+<g id="clust8" class="cluster">
+<title>cluster_library.domain.model.book</title>
+<polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="1122,-117.82 1122,-287.82 1310,-287.82 1310,-117.82 1122,-117.82"/>
+<text text-anchor="middle" x="1216" y="-272.62" font-family="Times,serif" font-size="14.00">book</text>
+</g>
+<!-- library.domain.model.order.Order -->
+<g id="node1" class="node">
+<title>library.domain.model.order.Order</title>
+<polygon fill="#eedd82" stroke="black" points="1285,-346.82 1213,-346.82 1213,-303.82 1285,-303.82 1285,-346.82"/>
+<text text-anchor="middle" x="1249" y="-331.62" font-family="Times,serif" font-size="14.00">書籍発注</text>
+<text text-anchor="middle" x="1249" y="-310.62" font-family="Times,serif" font-size="14.00">Order</text>
+</g>
+<!-- library.domain.model.book.Book -->
+<g id="node25" class="node">
+<title>library.domain.model.book.Book</title>
+<polygon fill="#eedd82" stroke="black" points="1276,-257.82 1222,-257.82 1222,-214.82 1276,-214.82 1276,-257.82"/>
+<text text-anchor="middle" x="1249" y="-242.62" font-family="Times,serif" font-size="14.00">本</text>
+<text text-anchor="middle" x="1249" y="-221.62" font-family="Times,serif" font-size="14.00">Book</text>
+</g>
+<!-- library.domain.model.order.Order&#45;&gt;library.domain.model.book.Book -->
+<g id="edge4" class="edge">
+<title>library.domain.model.order.Order&#45;&gt;library.domain.model.book.Book</title>
+<path fill="none" stroke="black" d="M1249,-303.7C1249,-293.16 1249,-280.11 1249,-268.38"/>
+<polygon fill="black" stroke="black" points="1252.5,-268.09 1249,-258.09 1245.5,-268.09 1252.5,-268.09"/>
+</g>
+<!-- library.domain.type.date.Date -->
+<g id="node2" class="node">
+<title>library.domain.type.date.Date</title>
+<polygon fill="#eedd82" stroke="black" points="340,-168.82 286,-168.82 286,-125.82 340,-125.82 340,-168.82"/>
+<text text-anchor="middle" x="313" y="-153.62" font-family="Times,serif" font-size="14.00">日付</text>
+<text text-anchor="middle" x="313" y="-132.62" font-family="Times,serif" font-size="14.00">Date</text>
+</g>
+<!-- library.domain.type.date.Year -->
+<g id="node3" class="node">
+<title>library.domain.type.date.Year</title>
+<polygon fill="#eedd82" stroke="black" points="252,-89.82 198,-89.82 198,-46.82 252,-46.82 252,-89.82"/>
+<text text-anchor="middle" x="225" y="-74.62" font-family="Times,serif" font-size="14.00">年</text>
+<text text-anchor="middle" x="225" y="-53.62" font-family="Times,serif" font-size="14.00">Year</text>
+</g>
+<!-- library.domain.type.date.Date&#45;&gt;library.domain.type.date.Year -->
+<g id="edge3" class="edge">
+<title>library.domain.type.date.Date&#45;&gt;library.domain.type.date.Year</title>
+<path fill="none" stroke="black" d="M289.42,-125.69C279.26,-116.8 267.23,-106.27 256.34,-96.74"/>
+<polygon fill="black" stroke="black" points="258.48,-93.96 248.65,-90.01 253.87,-99.23 258.48,-93.96"/>
+</g>
+<!-- library.domain.type.date.DayOfWeek -->
+<g id="node4" class="node">
+<title>library.domain.type.date.DayOfWeek</title>
+<polygon fill="#eedd82" stroke="black" points="355.62,-89.82 270.38,-89.82 270.38,-46.82 355.62,-46.82 355.62,-89.82"/>
+<text text-anchor="middle" x="313" y="-74.62" font-family="Times,serif" font-size="14.00">曜日</text>
+<text text-anchor="middle" x="313" y="-53.62" font-family="Times,serif" font-size="14.00">DayOfWeek</text>
+</g>
+<!-- library.domain.type.date.Date&#45;&gt;library.domain.type.date.DayOfWeek -->
+<g id="edge1" class="edge">
+<title>library.domain.type.date.Date&#45;&gt;library.domain.type.date.DayOfWeek</title>
+<path fill="none" stroke="black" d="M313,-125.69C313,-117.83 313,-108.7 313,-100.11"/>
+<polygon fill="black" stroke="black" points="316.5,-100.01 313,-90.01 309.5,-100.01 316.5,-100.01"/>
+</g>
+<!-- library.domain.type.date.Month -->
+<g id="node5" class="node">
+<title>library.domain.type.date.Month</title>
+<polygon fill="#eedd82" stroke="black" points="428,-89.82 374,-89.82 374,-46.82 428,-46.82 428,-89.82"/>
+<text text-anchor="middle" x="401" y="-74.62" font-family="Times,serif" font-size="14.00">月</text>
+<text text-anchor="middle" x="401" y="-53.62" font-family="Times,serif" font-size="14.00">Month</text>
+</g>
+<!-- library.domain.type.date.Date&#45;&gt;library.domain.type.date.Month -->
+<g id="edge2" class="edge">
+<title>library.domain.type.date.Date&#45;&gt;library.domain.type.date.Month</title>
+<path fill="none" stroke="black" d="M336.58,-125.69C346.74,-116.8 358.77,-106.27 369.66,-96.74"/>
+<polygon fill="black" stroke="black" points="372.13,-99.23 377.35,-90.01 367.52,-93.96 372.13,-99.23"/>
+</g>
+<!-- library.domain.model.reserving.WebReservingStatus -->
+<g id="node6" class="node">
+<title>library.domain.model.reserving.WebReservingStatus</title>
+<polygon fill="#eedd82" stroke="black" points="918.31,-347.64 785.69,-347.64 785.69,-303 918.31,-303 918.31,-347.64"/>
+<text text-anchor="middle" x="852" y="-332.53" font-family="Times,serif" font-size="14.00">Web予約の状態</text>
+<text text-anchor="middle" x="852" y="-309.71" font-family="Times,serif" font-size="14.00">WebReservingStatus</text>
+</g>
+<!-- library.domain.model.reserving.Reserving -->
+<g id="node7" class="node">
+<title>library.domain.model.reserving.Reserving</title>
+<polygon fill="#eedd82" stroke="black" points="767.27,-346.82 694.73,-346.82 694.73,-303.82 767.27,-303.82 767.27,-346.82"/>
+<text text-anchor="middle" x="731" y="-331.62" font-family="Times,serif" font-size="14.00">貸出予約</text>
+<text text-anchor="middle" x="731" y="-310.62" font-family="Times,serif" font-size="14.00">Reserving</text>
+</g>
+<!-- library.domain.model.reserving.LoanPreparationCompletionDate -->
+<g id="node9" class="node">
+<title>library.domain.model.reserving.LoanPreparationCompletionDate</title>
+<polygon fill="#eedd82" stroke="black" points="592.84,-257.82 391.16,-257.82 391.16,-214.82 592.84,-214.82 592.84,-257.82"/>
+<text text-anchor="middle" x="492" y="-242.62" font-family="Times,serif" font-size="14.00">貸出準備完了日</text>
+<text text-anchor="middle" x="492" y="-221.62" font-family="Times,serif" font-size="14.00">LoanPreparationCompletionDate</text>
+</g>
+<!-- library.domain.model.reserving.Reserving&#45;&gt;library.domain.model.reserving.LoanPreparationCompletionDate -->
+<g id="edge20" class="edge">
+<title>library.domain.model.reserving.Reserving&#45;&gt;library.domain.model.reserving.LoanPreparationCompletionDate</title>
+<path fill="none" stroke="black" d="M700.64,-303.55C695.86,-300.73 690.88,-298.05 686,-295.82 655.12,-281.71 619.95,-269.92 588.11,-260.71"/>
+<polygon fill="black" stroke="black" points="588.92,-257.3 578.35,-257.94 587.01,-264.04 588.92,-257.3"/>
+</g>
+<!-- library.domain.model.member.Member -->
+<g id="node19" class="node">
+<title>library.domain.model.member.Member</title>
+<polygon fill="#eedd82" stroke="black" points="1019.93,-257.82 956.07,-257.82 956.07,-214.82 1019.93,-214.82 1019.93,-257.82"/>
+<text text-anchor="middle" x="988" y="-242.62" font-family="Times,serif" font-size="14.00">会員</text>
+<text text-anchor="middle" x="988" y="-221.62" font-family="Times,serif" font-size="14.00">Member</text>
+</g>
+<!-- library.domain.model.reserving.Reserving&#45;&gt;library.domain.model.member.Member -->
+<g id="edge19" class="edge">
+<title>library.domain.model.reserving.Reserving&#45;&gt;library.domain.model.member.Member</title>
+<path fill="none" stroke="black" d="M759.37,-303.73C764.98,-300.55 770.99,-297.7 777,-295.82 809.49,-285.65 898.44,-300.58 930,-287.82 942.4,-282.8 953.98,-273.98 963.48,-265.09"/>
+<polygon fill="black" stroke="black" points="965.98,-267.54 970.63,-258.02 961.06,-262.56 965.98,-267.54"/>
+</g>
+<!-- library.domain.model.reserving.Reserving&#45;&gt;library.domain.model.book.Book -->
+<g id="edge18" class="edge">
+<title>library.domain.model.reserving.Reserving&#45;&gt;library.domain.model.book.Book</title>
+<path fill="none" stroke="black" d="M759.07,-303.71C764.75,-300.48 770.87,-297.63 777,-295.82 800.24,-288.97 1191.57,-299.11 1213,-287.82 1221.98,-283.09 1229.23,-275 1234.8,-266.66"/>
+<polygon fill="black" stroke="black" points="1237.85,-268.38 1240,-258.01 1231.85,-264.77 1237.85,-268.38"/>
+</g>
+<!-- library.domain.model.reserving.WebReservingReserveStatus -->
+<g id="node8" class="node">
+<title>library.domain.model.reserving.WebReservingReserveStatus</title>
+<polygon fill="#eedd82" stroke="black" points="676.9,-347.64 499.1,-347.64 499.1,-303 676.9,-303 676.9,-347.64"/>
+<text text-anchor="middle" x="588" y="-332.53" font-family="Times,serif" font-size="14.00">Web予約中の状態</text>
+<text text-anchor="middle" x="588" y="-309.71" font-family="Times,serif" font-size="14.00">WebReservingReserveStatus</text>
+</g>
+<!-- library.domain.model.reserving.LoanPreparationCompletionDate&#45;&gt;library.domain.type.date.Date -->
+<g id="edge21" class="edge">
+<title>library.domain.model.reserving.LoanPreparationCompletionDate&#45;&gt;library.domain.type.date.Date</title>
+<path fill="none" stroke="black" d="M449.58,-214.7C419.11,-199.89 378.47,-180.14 349.46,-166.04"/>
+<polygon fill="black" stroke="black" points="350.63,-162.72 340.1,-161.49 347.57,-169.01 350.63,-162.72"/>
+</g>
+<!-- library.domain.model.reserving.RetentionDeadline -->
+<g id="node10" class="node">
+<title>library.domain.model.reserving.RetentionDeadline</title>
+<polygon fill="#eedd82" stroke="black" points="481.47,-346.82 360.53,-346.82 360.53,-303.82 481.47,-303.82 481.47,-346.82"/>
+<text text-anchor="middle" x="421" y="-331.62" font-family="Times,serif" font-size="14.00">取置期限</text>
+<text text-anchor="middle" x="421" y="-310.62" font-family="Times,serif" font-size="14.00">RetentionDeadline</text>
+</g>
+<!-- library.domain.model.reserving.RetentionDeadline&#45;&gt;library.domain.type.date.Date -->
+<g id="edge23" class="edge">
+<title>library.domain.model.reserving.RetentionDeadline&#45;&gt;library.domain.type.date.Date</title>
+<path fill="none" stroke="black" d="M395.79,-303.78C390.79,-298.91 385.89,-293.47 382,-287.82 359.96,-255.8 366.58,-241.49 349,-206.82 344.07,-197.09 338.06,-186.84 332.38,-177.69"/>
+<polygon fill="black" stroke="black" points="335.16,-175.54 326.86,-168.96 329.25,-179.28 335.16,-175.54"/>
+</g>
+<!-- library.domain.model.reserving.RetentionDeadline&#45;&gt;library.domain.model.reserving.LoanPreparationCompletionDate -->
+<g id="edge22" class="edge">
+<title>library.domain.model.reserving.RetentionDeadline&#45;&gt;library.domain.model.reserving.LoanPreparationCompletionDate</title>
+<path fill="none" stroke="black" d="M437.83,-303.7C447.04,-292.41 458.61,-278.24 468.68,-265.89"/>
+<polygon fill="black" stroke="black" points="471.44,-268.05 475.05,-258.09 466.01,-263.63 471.44,-268.05"/>
+</g>
+<!-- library.domain.model.bookcollection.BookCollection -->
+<g id="node11" class="node">
+<title>library.domain.model.bookcollection.BookCollection</title>
+<polygon fill="#eedd82" stroke="black" points="1564.16,-346.82 1459.84,-346.82 1459.84,-303.82 1564.16,-303.82 1564.16,-346.82"/>
+<text text-anchor="middle" x="1512" y="-331.62" font-family="Times,serif" font-size="14.00">蔵書</text>
+<text text-anchor="middle" x="1512" y="-310.62" font-family="Times,serif" font-size="14.00">BookCollection</text>
+</g>
+<!-- library.domain.model.bookcollection.BookCollectionStatus -->
+<g id="node12" class="node">
+<title>library.domain.model.bookcollection.BookCollectionStatus</title>
+<polygon fill="#eedd82" stroke="black" points="1564.39,-257.82 1425.61,-257.82 1425.61,-214.82 1564.39,-214.82 1564.39,-257.82"/>
+<text text-anchor="middle" x="1495" y="-242.62" font-family="Times,serif" font-size="14.00">蔵書の状態</text>
+<text text-anchor="middle" x="1495" y="-221.62" font-family="Times,serif" font-size="14.00">BookCollectionStatus</text>
+</g>
+<!-- library.domain.model.bookcollection.BookCollection&#45;&gt;library.domain.model.bookcollection.BookCollectionStatus -->
+<g id="edge15" class="edge">
+<title>library.domain.model.bookcollection.BookCollection&#45;&gt;library.domain.model.bookcollection.BookCollectionStatus</title>
+<path fill="none" stroke="black" d="M1507.97,-303.7C1505.89,-293.05 1503.31,-279.85 1501,-268.03"/>
+<polygon fill="black" stroke="black" points="1504.41,-267.23 1499.06,-258.09 1497.54,-268.58 1504.41,-267.23"/>
+</g>
+<!-- library.domain.model.bookcollection.BookCollection&#45;&gt;library.domain.model.book.Book -->
+<g id="edge14" class="edge">
+<title>library.domain.model.bookcollection.BookCollection&#45;&gt;library.domain.model.book.Book</title>
+<path fill="none" stroke="black" d="M1473.76,-303.79C1466.39,-300.61 1458.59,-297.74 1451,-295.82 1421.43,-288.34 1342.55,-298.55 1314,-287.82 1300.46,-282.73 1287.47,-273.78 1276.71,-264.8"/>
+<polygon fill="black" stroke="black" points="1278.77,-261.96 1268.94,-258 1274.16,-267.22 1278.77,-261.96"/>
+</g>
+<!-- library.domain.model.bookcollection.LoanPeriodStatus -->
+<g id="node13" class="node">
+<title>library.domain.model.bookcollection.LoanPeriodStatus</title>
+<polygon fill="#eedd82" stroke="black" points="1441.55,-346.82 1326.45,-346.82 1326.45,-303.82 1441.55,-303.82 1441.55,-346.82"/>
+<text text-anchor="middle" x="1384" y="-331.62" font-family="Times,serif" font-size="14.00">貸出期限状態</text>
+<text text-anchor="middle" x="1384" y="-310.62" font-family="Times,serif" font-size="14.00">LoanPeriodStatus</text>
+</g>
+<!-- library.domain.model.bookonloan.LoanDate -->
+<g id="node14" class="node">
+<title>library.domain.model.bookonloan.LoanDate</title>
+<polygon fill="#eedd82" stroke="black" points="100.69,-257.82 29.31,-257.82 29.31,-214.82 100.69,-214.82 100.69,-257.82"/>
+<text text-anchor="middle" x="65" y="-242.62" font-family="Times,serif" font-size="14.00">貸出日</text>
+<text text-anchor="middle" x="65" y="-221.62" font-family="Times,serif" font-size="14.00">LoanDate</text>
+</g>
+<!-- library.domain.model.bookonloan.LoanDate&#45;&gt;library.domain.type.date.Date -->
+<g id="edge8" class="edge">
+<title>library.domain.model.bookonloan.LoanDate&#45;&gt;library.domain.type.date.Date</title>
+<path fill="none" stroke="black" d="M100.85,-215.17C106.82,-212.18 113.02,-209.27 119,-206.82 172.14,-185.02 236.42,-167.23 276.01,-157.2"/>
+<polygon fill="black" stroke="black" points="276.91,-160.59 285.76,-154.76 275.21,-153.8 276.91,-160.59"/>
+</g>
+<!-- library.domain.model.bookonloan.BookOnLoan -->
+<g id="node15" class="node">
+<title>library.domain.model.bookonloan.BookOnLoan</title>
+<polygon fill="#eedd82" stroke="black" points="337.21,-346.82 244.79,-346.82 244.79,-303.82 337.21,-303.82 337.21,-346.82"/>
+<text text-anchor="middle" x="291" y="-331.62" font-family="Times,serif" font-size="14.00">貸出図書</text>
+<text text-anchor="middle" x="291" y="-310.62" font-family="Times,serif" font-size="14.00">BookOnLoan</text>
+</g>
+<!-- library.domain.model.bookonloan.BookOnLoan&#45;&gt;library.domain.model.book.Book -->
+<g id="edge9" class="edge">
+<title>library.domain.model.bookonloan.BookOnLoan&#45;&gt;library.domain.model.book.Book</title>
+<path fill="none" stroke="black" d="M326.57,-303.78C333.78,-300.5 341.47,-297.61 349,-295.82 372.35,-290.28 1191.72,-298.91 1213,-287.82 1222,-283.13 1229.25,-275.05 1234.83,-266.71"/>
+<polygon fill="black" stroke="black" points="1237.88,-268.43 1240.03,-258.05 1231.88,-264.82 1237.88,-268.43"/>
+</g>
+<!-- library.domain.model.bookonloan.DelayPeriod -->
+<g id="node16" class="node">
+<title>library.domain.model.bookonloan.DelayPeriod</title>
+<polygon fill="#eedd82" stroke="black" points="213.98,-257.82 128.02,-257.82 128.02,-214.82 213.98,-214.82 213.98,-257.82"/>
+<text text-anchor="middle" x="171" y="-242.62" font-family="Times,serif" font-size="14.00">遅延日数</text>
+<text text-anchor="middle" x="171" y="-221.62" font-family="Times,serif" font-size="14.00">DelayPeriod</text>
+</g>
+<!-- library.domain.model.bookonloan.LoanPeriod -->
+<g id="node17" class="node">
+<title>library.domain.model.bookonloan.LoanPeriod</title>
+<polygon fill="#eedd82" stroke="black" points="97.82,-346.82 16.18,-346.82 16.18,-303.82 97.82,-303.82 97.82,-346.82"/>
+<text text-anchor="middle" x="57" y="-331.62" font-family="Times,serif" font-size="14.00">貸出期限</text>
+<text text-anchor="middle" x="57" y="-310.62" font-family="Times,serif" font-size="14.00">LoanPeriod</text>
+</g>
+<!-- library.domain.model.bookonloan.LoanPeriod&#45;&gt;library.domain.type.date.Date -->
+<g id="edge11" class="edge">
+<title>library.domain.model.bookonloan.LoanPeriod&#45;&gt;library.domain.type.date.Date</title>
+<path fill="none" stroke="black" d="M87.38,-303.82C93.34,-300.63 99.7,-297.75 106,-295.82 130.92,-288.18 200.55,-301.06 223,-287.82 264.39,-263.4 290.05,-211.6 302.9,-178.46"/>
+<polygon fill="black" stroke="black" points="306.28,-179.41 306.49,-168.82 299.72,-176.98 306.28,-179.41"/>
+</g>
+<!-- library.domain.model.bookonloan.LoanPeriod&#45;&gt;library.domain.model.bookonloan.LoanDate -->
+<g id="edge10" class="edge">
+<title>library.domain.model.bookonloan.LoanPeriod&#45;&gt;library.domain.model.bookonloan.LoanDate</title>
+<path fill="none" stroke="black" d="M58.9,-303.7C59.87,-293.16 61.06,-280.11 62.14,-268.38"/>
+<polygon fill="black" stroke="black" points="65.66,-268.37 63.09,-258.09 58.69,-267.73 65.66,-268.37"/>
+</g>
+<!-- library.domain.model.bookonloan.LoanRestrictions -->
+<g id="node18" class="node">
+<title>library.domain.model.bookonloan.LoanRestrictions</title>
+<polygon fill="#eedd82" stroke="black" points="226.65,-346.82 115.35,-346.82 115.35,-303.82 226.65,-303.82 226.65,-346.82"/>
+<text text-anchor="middle" x="171" y="-331.62" font-family="Times,serif" font-size="14.00">貸出制限</text>
+<text text-anchor="middle" x="171" y="-310.62" font-family="Times,serif" font-size="14.00">LoanRestrictions</text>
+</g>
+<!-- library.domain.model.bookonloan.LoanRestrictions&#45;&gt;library.domain.model.bookonloan.DelayPeriod -->
+<g id="edge12" class="edge">
+<title>library.domain.model.bookonloan.LoanRestrictions&#45;&gt;library.domain.model.bookonloan.DelayPeriod</title>
+<path fill="none" stroke="black" d="M171,-303.7C171,-293.16 171,-280.11 171,-268.38"/>
+<polygon fill="black" stroke="black" points="174.5,-268.09 171,-258.09 167.5,-268.09 174.5,-268.09"/>
+</g>
+<!-- library.domain.model.member.MemberType -->
+<g id="node21" class="node">
+<title>library.domain.model.member.MemberType</title>
+<polygon fill="#eedd82" stroke="black" points="1033.72,-168.82 942.28,-168.82 942.28,-125.82 1033.72,-125.82 1033.72,-168.82"/>
+<text text-anchor="middle" x="988" y="-153.62" font-family="Times,serif" font-size="14.00">会員種別</text>
+<text text-anchor="middle" x="988" y="-132.62" font-family="Times,serif" font-size="14.00">MemberType</text>
+</g>
+<!-- library.domain.model.bookonloan.LoanRestrictions&#45;&gt;library.domain.model.member.MemberType -->
+<g id="edge13" class="edge">
+<title>library.domain.model.bookonloan.LoanRestrictions&#45;&gt;library.domain.model.member.MemberType</title>
+<path fill="none" stroke="black" d="M214.97,-303.71C221.92,-300.84 229.1,-298.1 236,-295.82 251.15,-290.82 257.11,-295.67 271,-287.82 314.51,-263.23 303.91,-228.38 349,-206.82 367.31,-198.06 419.78,-200.64 440,-198.82 619.9,-182.62 832.96,-162.81 932.09,-153.55"/>
+<polygon fill="black" stroke="black" points="932.55,-157.02 942.18,-152.61 931.9,-150.05 932.55,-157.02"/>
+</g>
+<!-- library.domain.model.member.Name -->
+<g id="node20" class="node">
+<title>library.domain.model.member.Name</title>
+<polygon fill="#eedd82" stroke="black" points="1106,-168.82 1052,-168.82 1052,-125.82 1106,-125.82 1106,-168.82"/>
+<text text-anchor="middle" x="1079" y="-153.62" font-family="Times,serif" font-size="14.00">名前</text>
+<text text-anchor="middle" x="1079" y="-132.62" font-family="Times,serif" font-size="14.00">Name</text>
+</g>
+<!-- library.domain.model.member.Member&#45;&gt;library.domain.model.member.Name -->
+<g id="edge6" class="edge">
+<title>library.domain.model.member.Member&#45;&gt;library.domain.model.member.Name</title>
+<path fill="none" stroke="black" d="M1019.75,-217.09C1027.78,-211.74 1036.08,-205.51 1043,-198.82 1049.56,-192.47 1055.73,-184.79 1061.04,-177.35"/>
+<polygon fill="black" stroke="black" points="1064.11,-179.06 1066.86,-168.82 1058.33,-175.11 1064.11,-179.06"/>
+</g>
+<!-- library.domain.model.member.Member&#45;&gt;library.domain.model.member.MemberType -->
+<g id="edge5" class="edge">
+<title>library.domain.model.member.Member&#45;&gt;library.domain.model.member.MemberType</title>
+<path fill="none" stroke="black" d="M988,-214.7C988,-204.16 988,-191.11 988,-179.38"/>
+<polygon fill="black" stroke="black" points="991.5,-179.09 988,-169.09 984.5,-179.09 991.5,-179.09"/>
+</g>
+<!-- library.domain.model.bookshelf.Bookshelf -->
+<g id="node22" class="node">
+<title>library.domain.model.bookshelf.Bookshelf</title>
+<polygon fill="#eedd82" stroke="black" points="1548.55,-436.73 1475.45,-436.73 1475.45,-393.73 1548.55,-393.73 1548.55,-436.73"/>
+<text text-anchor="middle" x="1512" y="-421.53" font-family="Times,serif" font-size="14.00">書架</text>
+<text text-anchor="middle" x="1512" y="-400.53" font-family="Times,serif" font-size="14.00">Bookshelf</text>
+</g>
+<!-- library.domain.model.bookshelf.Bookshelf&#45;&gt;library.domain.model.bookcollection.BookCollection -->
+<g id="edge7" class="edge">
+<title>library.domain.model.bookshelf.Bookshelf&#45;&gt;library.domain.model.bookcollection.BookCollection</title>
+<path fill="none" stroke="black" d="M1512,-393.4C1512,-382.56 1512,-369.1 1512,-357.09"/>
+<polygon fill="black" stroke="black" points="1515.5,-357 1512,-347 1508.5,-357 1515.5,-357"/>
+</g>
+<!-- library.domain.model.book.Author -->
+<g id="node23" class="node">
+<title>library.domain.model.book.Author</title>
+<polygon fill="#eedd82" stroke="black" points="1185.66,-168.82 1130.34,-168.82 1130.34,-125.82 1185.66,-125.82 1185.66,-168.82"/>
+<text text-anchor="middle" x="1158" y="-153.62" font-family="Times,serif" font-size="14.00">著者</text>
+<text text-anchor="middle" x="1158" y="-132.62" font-family="Times,serif" font-size="14.00">Author</text>
+</g>
+<!-- library.domain.model.book.Title -->
+<g id="node24" class="node">
+<title>library.domain.model.book.Title</title>
+<polygon fill="#eedd82" stroke="black" points="1302.46,-168.82 1203.54,-168.82 1203.54,-125.82 1302.46,-125.82 1302.46,-168.82"/>
+<text text-anchor="middle" x="1253" y="-153.62" font-family="Times,serif" font-size="14.00">本のタイトル</text>
+<text text-anchor="middle" x="1253" y="-132.62" font-family="Times,serif" font-size="14.00">Title</text>
+</g>
+<!-- library.domain.model.book.Book&#45;&gt;library.domain.model.book.Author -->
+<g id="edge16" class="edge">
+<title>library.domain.model.book.Book&#45;&gt;library.domain.model.book.Author</title>
+<path fill="none" stroke="black" d="M1224.41,-214.54C1220.69,-211.79 1216.82,-209.13 1213,-206.82 1205.51,-202.29 1201.82,-204.31 1195,-198.82 1187.7,-192.94 1181.12,-185.29 1175.6,-177.73"/>
+<polygon fill="black" stroke="black" points="1178.17,-175.28 1169.63,-169 1172.39,-179.23 1178.17,-175.28"/>
+</g>
+<!-- library.domain.model.book.Book&#45;&gt;library.domain.model.book.Title -->
+<g id="edge17" class="edge">
+<title>library.domain.model.book.Book&#45;&gt;library.domain.model.book.Title</title>
+<path fill="none" stroke="black" d="M1249.95,-214.7C1250.43,-204.16 1251.03,-191.11 1251.57,-179.38"/>
+<polygon fill="black" stroke="black" points="1255.08,-179.24 1252.04,-169.09 1248.09,-178.92 1255.08,-179.24"/>
+</g>
+<!-- library.domain.model.book.BookType -->
+<g id="node26" class="node">
+<title>library.domain.model.book.BookType</title>
+<polygon fill="#eedd82" stroke="black" points="1204.13,-257.82 1129.87,-257.82 1129.87,-214.82 1204.13,-214.82 1204.13,-257.82"/>
+<text text-anchor="middle" x="1167" y="-242.62" font-family="Times,serif" font-size="14.00">本種別</text>
+<text text-anchor="middle" x="1167" y="-221.62" font-family="Times,serif" font-size="14.00">BookType</text>
+</g>
+</g>
+</svg>
