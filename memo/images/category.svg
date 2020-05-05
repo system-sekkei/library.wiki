@@ -178,9 +178,9 @@
 <polygon fill="none" stroke="black" points="201.71,-197.92 201.71,-224.92 300.71,-224.92 300.71,-197.92 201.71,-197.92"/>
 <text text-anchor="start" x="223.21" y="-210.72" font-family="Times,serif" font-size="14.00">貸出不可</text>
 </g>
-<!-- library.domain.model.book.BookType -->
+<!-- library.domain.model.book.bibliography.BookType -->
 <g id="node10" class="node">
-<title>library.domain.model.book.BookType</title>
+<title>library.domain.model.book.bibliography.BookType</title>
 <polygon fill="#eedd82" stroke="black" points="318.21,-577.42 184.21,-577.42 184.21,-436.42 318.21,-436.42 318.21,-577.42"/>
 <text text-anchor="start" x="230.21" y="-559.72" font-family="Times,serif" font-size="14.00">本種別</text>
 <text text-anchor="start" x="222.15" y="-545.72" font-family="Times,serif" font-size="14.00">BookType</text>

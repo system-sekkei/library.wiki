@@ -150,9 +150,9 @@
 <text text-anchor="middle" x="842" y="-232.62" font-family="Times,serif" font-size="14.00">書架</text>
 <text text-anchor="middle" x="842" y="-211.62" font-family="Times,serif" font-size="14.00">BookShelf</text>
 </g>
-<!-- library.domain.model.book.Book -->
+<!-- library.domain.model.book.bibliography.Book -->
 <g id="node13" class="node">
-<title>library.domain.model.book.Book</title>
+<title>library.domain.model.book.bibliography.Book</title>
 <polygon fill="#eedd82" stroke="black" points="958,-247.82 904,-247.82 904,-204.82 958,-204.82 958,-247.82"/>
 <text text-anchor="middle" x="931" y="-232.62" font-family="Times,serif" font-size="14.00">本</text>
 <text text-anchor="middle" x="931" y="-211.62" font-family="Times,serif" font-size="14.00">Book</text>
