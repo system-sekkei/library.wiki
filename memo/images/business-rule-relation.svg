@@ -285,16 +285,16 @@
 <path fill="none" stroke="black" d="M171,-303.7C171,-293.16 171,-280.11 171,-268.38"/>
 <polygon fill="black" stroke="black" points="174.5,-268.09 171,-258.09 167.5,-268.09 174.5,-268.09"/>
 </g>
-<!-- library.domain.model.member.MemberType -->
+<!-- library.domain.model.loan.rule.MemberType -->
 <g id="node21" class="node">
-<title>library.domain.model.member.MemberType</title>
+<title>library.domain.model.loan.rule.MemberType</title>
 <polygon fill="#eedd82" stroke="black" points="1033.72,-168.82 942.28,-168.82 942.28,-125.82 1033.72,-125.82 1033.72,-168.82"/>
 <text text-anchor="middle" x="988" y="-153.62" font-family="Times,serif" font-size="14.00">会員種別</text>
 <text text-anchor="middle" x="988" y="-132.62" font-family="Times,serif" font-size="14.00">MemberType</text>
 </g>
-<!-- library.domain.model.bookonloan.LoanRestrictions&#45;&gt;library.domain.model.member.MemberType -->
+<!-- library.domain.model.bookonloan.LoanRestrictions&#45;&gt;library.domain.model.loan.rule.MemberType -->
 <g id="edge13" class="edge">
-<title>library.domain.model.bookonloan.LoanRestrictions&#45;&gt;library.domain.model.member.MemberType</title>
+<title>library.domain.model.bookonloan.LoanRestrictions&#45;&gt;library.domain.model.loan.rule.MemberType</title>
 <path fill="none" stroke="black" d="M214.97,-303.71C221.92,-300.84 229.1,-298.1 236,-295.82 251.15,-290.82 257.11,-295.67 271,-287.82 314.51,-263.23 303.91,-228.38 349,-206.82 367.31,-198.06 419.78,-200.64 440,-198.82 619.9,-182.62 832.96,-162.81 932.09,-153.55"/>
 <polygon fill="black" stroke="black" points="932.55,-157.02 942.18,-152.61 931.9,-150.05 932.55,-157.02"/>
 </g>
@@ -311,9 +311,9 @@
 <path fill="none" stroke="black" d="M1019.75,-217.09C1027.78,-211.74 1036.08,-205.51 1043,-198.82 1049.56,-192.47 1055.73,-184.79 1061.04,-177.35"/>
 <polygon fill="black" stroke="black" points="1064.11,-179.06 1066.86,-168.82 1058.33,-175.11 1064.11,-179.06"/>
 </g>
-<!-- library.domain.model.member.Member&#45;&gt;library.domain.model.member.MemberType -->
+<!-- library.domain.model.member.Member&#45;&gt;library.domain.model.loan.rule.MemberType -->
 <g id="edge5" class="edge">
-<title>library.domain.model.member.Member&#45;&gt;library.domain.model.member.MemberType</title>
+<title>library.domain.model.member.Member&#45;&gt;library.domain.model.loan.rule.MemberType</title>
 <path fill="none" stroke="black" d="M988,-214.7C988,-204.16 988,-191.11 988,-179.38"/>
 <polygon fill="black" stroke="black" points="991.5,-179.09 988,-169.09 984.5,-179.09 991.5,-179.09"/>
 </g>
