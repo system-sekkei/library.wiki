@@ -139,9 +139,9 @@
 <polygon fill="none" stroke="black" points="387.71,-19.92 387.71,-46.92 552.71,-46.92 552.71,-19.92 387.71,-19.92"/>
 <text text-anchor="start" x="442.21" y="-32.72" font-family="Times,serif" font-size="14.00">準備完了</text>
 </g>
-<!-- library.domain.model.loan.rule.MemberType -->
+<!-- library.domain.model.member.MemberType -->
 <g id="node7" class="node">
-<title>library.domain.model.loan.rule.MemberType</title>
+<title>library.domain.model.member.MemberType</title>
 <polygon fill="#eedd82" stroke="black" points="110.21,-537.42 15.21,-537.42 15.21,-436.42 110.21,-436.42 110.21,-537.42"/>
 <text text-anchor="start" x="35.21" y="-519.72" font-family="Times,serif" font-size="14.00">会員種別</text>
 <text text-anchor="start" x="25.61" y="-505.72" font-family="Times,serif" font-size="14.00">MemberType</text>
