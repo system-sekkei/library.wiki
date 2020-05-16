@@ -39,7 +39,7 @@
 <text text-anchor="middle" x="175.98" y="-364.08" font-family="Times,serif" font-size="14.00">bookonloan</text>
 </g>
 <g id="clust8" class="cluster">
-<title>cluster_library.domain.model.book</title>
+<title>cluster_library.domain.model.item</title>
 <polygon fill="none" stroke="lightgray" points="175.98,-428.28 175.98,-607.28 325.98,-607.28 325.98,-428.28 175.98,-428.28"/>
 <text text-anchor="middle" x="250.98" y="-592.08" font-family="Times,serif" font-size="14.00">book</text>
 </g>
@@ -178,9 +178,9 @@
 <polygon fill="none" stroke="black" points="201.71,-197.92 201.71,-224.92 300.71,-224.92 300.71,-197.92 201.71,-197.92"/>
 <text text-anchor="start" x="223.21" y="-210.72" font-family="Times,serif" font-size="14.00">貸出不可</text>
 </g>
-<!-- library.domain.model.book.bibliography.BookType -->
+<!-- library.domain.model.item.bibliography.BookType -->
 <g id="node10" class="node">
-<title>library.domain.model.book.bibliography.BookType</title>
+<title>library.domain.model.item.bibliography.BookType</title>
 <polygon fill="#eedd82" stroke="black" points="318.21,-577.42 184.21,-577.42 184.21,-436.42 318.21,-436.42 318.21,-577.42"/>
 <text text-anchor="start" x="230.21" y="-559.72" font-family="Times,serif" font-size="14.00">本種別</text>
 <text text-anchor="start" x="222.15" y="-545.72" font-family="Times,serif" font-size="14.00">BookType</text>

@@ -20,9 +20,9 @@
 <polygon fill="lightyellow" stroke="black" points="91.16,-82.82 15.95,-82.82 15.95,-46.82 91.16,-46.82 91.16,-82.82"/>
 <text text-anchor="middle" x="53.55" y="-65.03" font-family="Times,serif" font-size="14.00">enum以外</text>
 </g>
-<!-- library.domain.model.book.bibliography.BookType -->
+<!-- library.domain.model.item.bibliography.BookType -->
 <g id="node3" class="node">
-<title>library.domain.model.book.bibliography.BookType</title>
+<title>library.domain.model.item.bibliography.BookType</title>
 <polygon fill="#eedd82" stroke="black" points="267.71,-164.32 193.45,-164.32 193.45,-121.32 267.71,-121.32 267.71,-164.32"/>
 <text text-anchor="middle" x="230.58" y="-149.12" font-family="Times,serif" font-size="14.00">本種別</text>
 <text text-anchor="middle" x="230.58" y="-128.12" font-family="Times,serif" font-size="14.00">BookType</text>

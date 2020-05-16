@@ -31,16 +31,16 @@
 <text text-anchor="middle" x="480.19" y="-153.62" font-family="Times,serif" font-size="14.00">書籍発注</text>
 <text text-anchor="middle" x="480.19" y="-132.62" font-family="Times,serif" font-size="14.00">order</text>
 </g>
-<!-- library.domain.model.book -->
+<!-- library.domain.model.item -->
 <g id="node3" class="node">
-<title>library.domain.model.book</title>
+<title>library.domain.model.item</title>
 <polygon fill="#eedd82" stroke="black" points="349.19,-89.82 295.19,-89.82 295.19,-46.82 349.19,-46.82 349.19,-89.82"/>
 <text text-anchor="middle" x="322.19" y="-74.62" font-family="Times,serif" font-size="14.00">本</text>
 <text text-anchor="middle" x="322.19" y="-53.62" font-family="Times,serif" font-size="14.00">book</text>
 </g>
-<!-- library.domain.model.order&#45;&gt;library.domain.model.book -->
+<!-- library.domain.model.order&#45;&gt;library.domain.model.item -->
 <g id="edge1" class="edge">
-<title>library.domain.model.order&#45;&gt;library.domain.model.book</title>
+<title>library.domain.model.order&#45;&gt;library.domain.model.item</title>
 <path fill="none" stroke="black" d="M443.95,-128.65C418.31,-116.16 384.07,-99.47 358.43,-86.98"/>
 <polygon fill="black" stroke="black" points="359.93,-83.81 349.4,-82.58 356.86,-90.11 359.93,-83.81"/>
 </g>
@@ -64,9 +64,9 @@
 <path fill="none" stroke="black" d="M376.19,-209.87C376.19,-200.61 376.19,-189.5 376.19,-179.29"/>
 <polygon fill="black" stroke="black" points="379.69,-179.09 376.19,-169.09 372.69,-179.09 379.69,-179.09"/>
 </g>
-<!-- library.domain.model.bookcollection&#45;&gt;library.domain.model.book -->
+<!-- library.domain.model.bookcollection&#45;&gt;library.domain.model.item -->
 <g id="edge7" class="edge">
-<title>library.domain.model.bookcollection&#45;&gt;library.domain.model.book</title>
+<title>library.domain.model.bookcollection&#45;&gt;library.domain.model.item</title>
 <path fill="none" stroke="black" d="M361.72,-125.69C355.85,-117.31 348.97,-107.49 342.6,-98.42"/>
 <polygon fill="black" stroke="black" points="345.31,-96.19 336.71,-90.01 339.58,-100.21 345.31,-96.19"/>
 </g>
@@ -77,9 +77,9 @@
 <text text-anchor="middle" x="269.19" y="-153.62" font-family="Times,serif" font-size="14.00">貸出予約</text>
 <text text-anchor="middle" x="269.19" y="-132.62" font-family="Times,serif" font-size="14.00">reservation</text>
 </g>
-<!-- library.domain.model.reservation&#45;&gt;library.domain.model.book -->
+<!-- library.domain.model.reservation&#45;&gt;library.domain.model.item -->
 <g id="edge3" class="edge">
-<title>library.domain.model.reservation&#45;&gt;library.domain.model.book</title>
+<title>library.domain.model.reservation&#45;&gt;library.domain.model.item</title>
 <path fill="none" stroke="black" d="M283.4,-125.69C289.16,-117.31 295.92,-107.49 302.17,-98.42"/>
 <polygon fill="black" stroke="black" points="305.17,-100.23 307.95,-90.01 299.4,-96.26 305.17,-100.23"/>
 </g>
@@ -103,9 +103,9 @@
 <text text-anchor="middle" x="171.19" y="-153.62" font-family="Times,serif" font-size="14.00">貸出図書</text>
 <text text-anchor="middle" x="171.19" y="-132.62" font-family="Times,serif" font-size="14.00">bookonloan</text>
 </g>
-<!-- library.domain.model.bookonloan&#45;&gt;library.domain.model.book -->
+<!-- library.domain.model.bookonloan&#45;&gt;library.domain.model.item -->
 <g id="edge5" class="edge">
-<title>library.domain.model.bookonloan&#45;&gt;library.domain.model.book</title>
+<title>library.domain.model.bookonloan&#45;&gt;library.domain.model.item</title>
 <path fill="none" stroke="black" d="M211.66,-125.69C234.74,-113.91 263.44,-99.28 285.81,-87.87"/>
 <polygon fill="black" stroke="black" points="287.66,-90.86 294.98,-83.2 284.48,-84.62 287.66,-90.86"/>
 </g>
