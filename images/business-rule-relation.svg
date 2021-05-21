@@ -39,7 +39,7 @@
 <text text-anchor="middle" x="842" y="-262.62" font-family="Times,serif" font-size="14.00">bookshelf</text>
 </g>
 <g id="clust8" class="cluster">
-<title>cluster_library.domain.model.item</title>
+<title>cluster_library.domain.model.book</title>
 <polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="896,-196.82 896,-277.82 966,-277.82 966,-196.82 896,-196.82"/>
 <text text-anchor="middle" x="931" y="-262.62" font-family="Times,serif" font-size="14.00">book</text>
 </g>
@@ -150,9 +150,9 @@
 <text text-anchor="middle" x="842" y="-232.62" font-family="Times,serif" font-size="14.00">書架</text>
 <text text-anchor="middle" x="842" y="-211.62" font-family="Times,serif" font-size="14.00">BookShelf</text>
 </g>
-<!-- library.domain.model.item.bibliography.Book -->
+<!-- library.domain.model.book.bibliography.Book -->
 <g id="node13" class="node">
-<title>library.domain.model.item.bibliography.Book</title>
+<title>library.domain.model.book.bibliography.Book</title>
 <polygon fill="#eedd82" stroke="black" points="958,-247.82 904,-247.82 904,-204.82 958,-204.82 958,-247.82"/>
 <text text-anchor="middle" x="931" y="-232.62" font-family="Times,serif" font-size="14.00">本</text>
 <text text-anchor="middle" x="931" y="-211.62" font-family="Times,serif" font-size="14.00">Book</text>

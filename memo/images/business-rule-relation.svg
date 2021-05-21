@@ -39,7 +39,7 @@
 <text text-anchor="middle" x="1512" y="-451.53" font-family="Times,serif" font-size="14.00">bookshelf</text>
 </g>
 <g id="clust8" class="cluster">
-<title>cluster_library.domain.model.item</title>
+<title>cluster_library.domain.model.book</title>
 <polygon fill="lemonchiffon" stroke="#eedd82" stroke-width="2" points="1122,-117.82 1122,-287.82 1310,-287.82 1310,-117.82 1122,-117.82"/>
 <text text-anchor="middle" x="1216" y="-272.62" font-family="Times,serif" font-size="14.00">book</text>
 </g>
@@ -50,16 +50,16 @@
 <text text-anchor="middle" x="1249" y="-331.62" font-family="Times,serif" font-size="14.00">書籍発注</text>
 <text text-anchor="middle" x="1249" y="-310.62" font-family="Times,serif" font-size="14.00">Order</text>
 </g>
-<!-- library.domain.model.item.bibliography.Book -->
+<!-- library.domain.model.book.bibliography.Book -->
 <g id="node25" class="node">
-<title>library.domain.model.item.bibliography.Book</title>
+<title>library.domain.model.book.bibliography.Book</title>
 <polygon fill="#eedd82" stroke="black" points="1276,-257.82 1222,-257.82 1222,-214.82 1276,-214.82 1276,-257.82"/>
 <text text-anchor="middle" x="1249" y="-242.62" font-family="Times,serif" font-size="14.00">本</text>
 <text text-anchor="middle" x="1249" y="-221.62" font-family="Times,serif" font-size="14.00">Book</text>
 </g>
-<!-- library.domain.model.order.Order&#45;&gt;library.domain.model.item.bibliography.Book -->
+<!-- library.domain.model.order.Order&#45;&gt;library.domain.model.book.bibliography.Book -->
 <g id="edge4" class="edge">
-<title>library.domain.model.order.Order&#45;&gt;library.domain.model.item.bibliography.Book</title>
+<title>library.domain.model.order.Order&#45;&gt;library.domain.model.book.bibliography.Book</title>
 <path fill="none" stroke="black" d="M1249,-303.7C1249,-293.16 1249,-280.11 1249,-268.38"/>
 <polygon fill="black" stroke="black" points="1252.5,-268.09 1249,-258.09 1245.5,-268.09 1252.5,-268.09"/>
 </g>
@@ -149,9 +149,9 @@
 <path fill="none" stroke="black" d="M759.37,-303.73C764.98,-300.55 770.99,-297.7 777,-295.82 809.49,-285.65 898.44,-300.58 930,-287.82 942.4,-282.8 953.98,-273.98 963.48,-265.09"/>
 <polygon fill="black" stroke="black" points="965.98,-267.54 970.63,-258.02 961.06,-262.56 965.98,-267.54"/>
 </g>
-<!-- library.domain.model.reserving.Reserving&#45;&gt;library.domain.model.item.bibliography.Book -->
+<!-- library.domain.model.reserving.Reserving&#45;&gt;library.domain.model.book.bibliography.Book -->
 <g id="edge18" class="edge">
-<title>library.domain.model.reserving.Reserving&#45;&gt;library.domain.model.item.bibliography.Book</title>
+<title>library.domain.model.reserving.Reserving&#45;&gt;library.domain.model.book.bibliography.Book</title>
 <path fill="none" stroke="black" d="M759.07,-303.71C764.75,-300.48 770.87,-297.63 777,-295.82 800.24,-288.97 1191.57,-299.11 1213,-287.82 1221.98,-283.09 1229.23,-275 1234.8,-266.66"/>
 <polygon fill="black" stroke="black" points="1237.85,-268.38 1240,-258.01 1231.85,-264.77 1237.85,-268.38"/>
 </g>
@@ -207,9 +207,9 @@
 <path fill="none" stroke="black" d="M1507.97,-303.7C1505.89,-293.05 1503.31,-279.85 1501,-268.03"/>
 <polygon fill="black" stroke="black" points="1504.41,-267.23 1499.06,-258.09 1497.54,-268.58 1504.41,-267.23"/>
 </g>
-<!-- library.domain.model.bookcollection.BookCollection&#45;&gt;library.domain.model.item.bibliography.Book -->
+<!-- library.domain.model.bookcollection.BookCollection&#45;&gt;library.domain.model.book.bibliography.Book -->
 <g id="edge14" class="edge">
-<title>library.domain.model.bookcollection.BookCollection&#45;&gt;library.domain.model.item.bibliography.Book</title>
+<title>library.domain.model.bookcollection.BookCollection&#45;&gt;library.domain.model.book.bibliography.Book</title>
 <path fill="none" stroke="black" d="M1473.76,-303.79C1466.39,-300.61 1458.59,-297.74 1451,-295.82 1421.43,-288.34 1342.55,-298.55 1314,-287.82 1300.46,-282.73 1287.47,-273.78 1276.71,-264.8"/>
 <polygon fill="black" stroke="black" points="1278.77,-261.96 1268.94,-258 1274.16,-267.22 1278.77,-261.96"/>
 </g>
@@ -240,9 +240,9 @@
 <text text-anchor="middle" x="291" y="-331.62" font-family="Times,serif" font-size="14.00">貸出図書</text>
 <text text-anchor="middle" x="291" y="-310.62" font-family="Times,serif" font-size="14.00">BookOnLoan</text>
 </g>
-<!-- library.domain.model.bookonloan.BookOnLoan&#45;&gt;library.domain.model.item.bibliography.Book -->
+<!-- library.domain.model.bookonloan.BookOnLoan&#45;&gt;library.domain.model.book.bibliography.Book -->
 <g id="edge9" class="edge">
-<title>library.domain.model.bookonloan.BookOnLoan&#45;&gt;library.domain.model.item.bibliography.Book</title>
+<title>library.domain.model.bookonloan.BookOnLoan&#45;&gt;library.domain.model.book.bibliography.Book</title>
 <path fill="none" stroke="black" d="M326.57,-303.78C333.78,-300.5 341.47,-297.61 349,-295.82 372.35,-290.28 1191.72,-298.91 1213,-287.82 1222,-283.13 1229.25,-275.05 1234.83,-266.71"/>
 <polygon fill="black" stroke="black" points="1237.88,-268.43 1240.03,-258.05 1231.88,-264.82 1237.88,-268.43"/>
 </g>
@@ -330,35 +330,35 @@
 <path fill="none" stroke="black" d="M1512,-393.4C1512,-382.56 1512,-369.1 1512,-357.09"/>
 <polygon fill="black" stroke="black" points="1515.5,-357 1512,-347 1508.5,-357 1515.5,-357"/>
 </g>
-<!-- library.domain.model.item.bibliography.Author -->
+<!-- library.domain.model.book.bibliography.Author -->
 <g id="node23" class="node">
-<title>library.domain.model.item.bibliography.Author</title>
+<title>library.domain.model.book.bibliography.Author</title>
 <polygon fill="#eedd82" stroke="black" points="1185.66,-168.82 1130.34,-168.82 1130.34,-125.82 1185.66,-125.82 1185.66,-168.82"/>
 <text text-anchor="middle" x="1158" y="-153.62" font-family="Times,serif" font-size="14.00">著者</text>
 <text text-anchor="middle" x="1158" y="-132.62" font-family="Times,serif" font-size="14.00">Author</text>
 </g>
-<!-- library.domain.model.item.bibliography.Title -->
+<!-- library.domain.model.book.bibliography.Title -->
 <g id="node24" class="node">
-<title>library.domain.model.item.bibliography.Title</title>
+<title>library.domain.model.book.bibliography.Title</title>
 <polygon fill="#eedd82" stroke="black" points="1302.46,-168.82 1203.54,-168.82 1203.54,-125.82 1302.46,-125.82 1302.46,-168.82"/>
 <text text-anchor="middle" x="1253" y="-153.62" font-family="Times,serif" font-size="14.00">本のタイトル</text>
 <text text-anchor="middle" x="1253" y="-132.62" font-family="Times,serif" font-size="14.00">Title</text>
 </g>
-<!-- library.domain.model.item.bibliography.Book&#45;&gt;library.domain.model.item.bibliography.Author -->
+<!-- library.domain.model.book.bibliography.Book&#45;&gt;library.domain.model.book.bibliography.Author -->
 <g id="edge16" class="edge">
-<title>library.domain.model.item.bibliography.Book&#45;&gt;library.domain.model.item.bibliography.Author</title>
+<title>library.domain.model.book.bibliography.Book&#45;&gt;library.domain.model.book.bibliography.Author</title>
 <path fill="none" stroke="black" d="M1224.41,-214.54C1220.69,-211.79 1216.82,-209.13 1213,-206.82 1205.51,-202.29 1201.82,-204.31 1195,-198.82 1187.7,-192.94 1181.12,-185.29 1175.6,-177.73"/>
 <polygon fill="black" stroke="black" points="1178.17,-175.28 1169.63,-169 1172.39,-179.23 1178.17,-175.28"/>
 </g>
-<!-- library.domain.model.item.bibliography.Book&#45;&gt;library.domain.model.item.bibliography.Title -->
+<!-- library.domain.model.book.bibliography.Book&#45;&gt;library.domain.model.book.bibliography.Title -->
 <g id="edge17" class="edge">
-<title>library.domain.model.item.bibliography.Book&#45;&gt;library.domain.model.item.bibliography.Title</title>
+<title>library.domain.model.book.bibliography.Book&#45;&gt;library.domain.model.book.bibliography.Title</title>
 <path fill="none" stroke="black" d="M1249.95,-214.7C1250.43,-204.16 1251.03,-191.11 1251.57,-179.38"/>
 <polygon fill="black" stroke="black" points="1255.08,-179.24 1252.04,-169.09 1248.09,-178.92 1255.08,-179.24"/>
 </g>
-<!-- library.domain.model.item.bibliography.BookType -->
+<!-- library.domain.model.book.bibliography.BookType -->
 <g id="node26" class="node">
-<title>library.domain.model.item.bibliography.BookType</title>
+<title>library.domain.model.book.bibliography.BookType</title>
 <polygon fill="#eedd82" stroke="black" points="1204.13,-257.82 1129.87,-257.82 1129.87,-214.82 1204.13,-214.82 1204.13,-257.82"/>
 <text text-anchor="middle" x="1167" y="-242.62" font-family="Times,serif" font-size="14.00">本種別</text>
 <text text-anchor="middle" x="1167" y="-221.62" font-family="Times,serif" font-size="14.00">BookType</text>
